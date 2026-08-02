@@ -1,0 +1,7 @@
+namespace corpus.reject.unterminated_comment;
+
+bi0 main() {
+    /* comentário sem fechamento
+    finish to 0;
+}
+

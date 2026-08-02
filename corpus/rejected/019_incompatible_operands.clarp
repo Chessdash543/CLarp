@@ -1,0 +1,7 @@
+namespace corpus.reject.incompatible_operands;
+
+bi0 main() {
+    get i32 as value = 1 + true;
+    finish to value;
+}
+

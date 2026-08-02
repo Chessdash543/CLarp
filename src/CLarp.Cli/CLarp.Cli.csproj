@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>CLarp.Cli</RootNamespace>
+    <AssemblyName>clarp</AssemblyName>
+    <Description>Driver de linha de comando do compilador C Larp.</Description>
+    <UseAppHost>true</UseAppHost>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile
+      Include="../CLarp.Compiler/**/*.cs"
+      Exclude="../CLarp.Compiler/bin/**/*.cs;../CLarp.Compiler/obj/**/*.cs"
+      LinkBase="Compiler" />
+    <Compile
+      Include="../CLarp.Studio/**/*.cs"
+      Exclude="../CLarp.Studio/bin/**/*.cs;../CLarp.Studio/obj/**/*.cs"
+      LinkBase="Studio" />
+  </ItemGroup>
+</Project>

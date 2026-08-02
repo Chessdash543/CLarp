@@ -1,0 +1,8 @@
+namespace corpus.reject.use_after_declaration;
+
+bi0 main() {
+    finish to 0;
+}
+
+use<std.io> as io;
+

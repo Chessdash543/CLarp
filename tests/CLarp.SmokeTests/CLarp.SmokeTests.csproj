@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>CLarp.SmokeTests</RootNamespace>
+    <AssemblyName>CLarp.SmokeTests</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile
+      Include="../../src/CLarp.Cli/**/*.cs"
+      Exclude="../../src/CLarp.Cli/Program.cs;../../src/CLarp.Cli/bin/**/*.cs;../../src/CLarp.Cli/obj/**/*.cs"
+      LinkBase="Cli" />
+    <Compile
+      Include="../../src/CLarp.Compiler/**/*.cs"
+      Exclude="../../src/CLarp.Compiler/bin/**/*.cs;../../src/CLarp.Compiler/obj/**/*.cs"
+      LinkBase="Compiler" />
+    <Compile
+      Include="../../src/CLarp.Studio/**/*.cs"
+      Exclude="../../src/CLarp.Studio/bin/**/*.cs;../../src/CLarp.Studio/obj/**/*.cs"
+      LinkBase="Studio" />
+  </ItemGroup>
+</Project>

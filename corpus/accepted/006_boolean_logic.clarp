@@ -1,0 +1,13 @@
+namespace corpus.accept.boolean_logic;
+
+bi0 main() {
+    get bool as ready = true;
+    get bool as blocked = false;
+
+    if (ready && !blocked || blocked) {
+        finish to 0;
+    }
+
+    finish to 1;
+}
+

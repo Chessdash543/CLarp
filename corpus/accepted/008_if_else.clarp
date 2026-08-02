@@ -1,0 +1,12 @@
+namespace corpus.accept.if_else;
+
+bi0 main() {
+    get i32 as value = 10;
+
+    if (value == 10) {
+        finish to 7;
+    } else {
+        finish to 9;
+    }
+}
+

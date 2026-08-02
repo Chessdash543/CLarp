@@ -1,0 +1,13 @@
+namespace corpus.accept.nested_scope;
+
+bi0 main() {
+    get i32 as outer = 10;
+
+    {
+        get i32 as inner = 5;
+        outer += inner;
+    }
+
+    finish to outer;
+}
+

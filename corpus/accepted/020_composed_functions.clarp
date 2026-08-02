@@ -1,0 +1,14 @@
+namespace corpus.accept.composed_functions;
+
+fn i32 square(get i32 as value) {
+    finish to value * value;
+}
+
+fn i32 add(get i32 as first, get i32 as second) {
+    finish to first + second;
+}
+
+bi0 main() {
+    finish to add(square(5), 15);
+}
+

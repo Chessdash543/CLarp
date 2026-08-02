@@ -1,0 +1,5 @@
+namespace corpus.reject.invalid_entry;
+
+bi0 start() {
+    finish to 0;
+}

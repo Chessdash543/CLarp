@@ -1,0 +1,6 @@
+namespace corpus.reject.missing_semicolon
+
+bi0 main() {
+    finish to 0;
+}
+

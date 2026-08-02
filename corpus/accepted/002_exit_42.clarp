@@ -1,0 +1,6 @@
+namespace corpus.accept.exit_42;
+
+bi0 main() {
+    finish to 42;
+}
+

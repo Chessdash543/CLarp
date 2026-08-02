@@ -1,0 +1,14 @@
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/bin/Release/net10.0/CLarp.SmokeTests
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/bin/Release/net10.0/CLarp.SmokeTests.deps.json
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/bin/Release/net10.0/CLarp.SmokeTests.runtimeconfig.json
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/bin/Release/net10.0/CLarp.SmokeTests.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/bin/Release/net10.0/CLarp.SmokeTests.pdb
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/obj/Release/net10.0/CLarp.SmokeTests.GeneratedMSBuildEditorConfig.editorconfig
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/obj/Release/net10.0/CLarp.SmokeTests.AssemblyInfoInputs.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/obj/Release/net10.0/CLarp.SmokeTests.AssemblyInfo.cs
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/obj/Release/net10.0/CLarp.SmokeTests.csproj.CoreCompileInputs.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/obj/Release/net10.0/CLarp.SmokeTests.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/obj/Release/net10.0/refint/CLarp.SmokeTests.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/obj/Release/net10.0/CLarp.SmokeTests.pdb
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/obj/Release/net10.0/CLarp.SmokeTests.genruntimeconfig.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tests/CLarp.SmokeTests/obj/Release/net10.0/ref/CLarp.SmokeTests.dll

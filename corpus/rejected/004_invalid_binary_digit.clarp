@@ -1,0 +1,7 @@
+namespace corpus.reject.invalid_binary_digit;
+
+bi0 main() {
+    get i32 as value = 0b102;
+    finish to value;
+}
+

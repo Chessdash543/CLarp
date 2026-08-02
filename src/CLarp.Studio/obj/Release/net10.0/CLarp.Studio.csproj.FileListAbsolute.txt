@@ -1,0 +1,15 @@
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/bin/Release/net10.0/CLarp.Studio.deps.json
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/bin/Release/net10.0/CLarp.Studio.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/bin/Release/net10.0/CLarp.Studio.pdb
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/bin/Release/net10.0/CLarp.Compiler.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/bin/Release/net10.0/CLarp.Compiler.pdb
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/obj/Release/net10.0/CLarp.Studio.csproj.AssemblyReference.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/obj/Release/net10.0/CLarp.Studio.GeneratedMSBuildEditorConfig.editorconfig
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/obj/Release/net10.0/CLarp.Studio.AssemblyInfoInputs.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/obj/Release/net10.0/CLarp.Studio.AssemblyInfo.cs
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/obj/Release/net10.0/CLarp.Studio.csproj.CoreCompileInputs.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/obj/Release/net10.0/CLarp.St.22C1E230.Up2Date
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/obj/Release/net10.0/CLarp.Studio.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/obj/Release/net10.0/refint/CLarp.Studio.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/obj/Release/net10.0/CLarp.Studio.pdb
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Studio/obj/Release/net10.0/ref/CLarp.Studio.dll

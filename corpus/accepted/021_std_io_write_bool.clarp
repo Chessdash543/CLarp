@@ -1,0 +1,9 @@
+namespace corpus.accept.write_bool;
+
+use<std.io> as io;
+
+bi0 main() {
+    io::write_bool(true);
+    finish to 0;
+}
+

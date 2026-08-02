@@ -1,0 +1,6 @@
+namespace corpus.reject.unknown_identifier;
+
+bi0 main() {
+    finish to missing_value;
+}
+

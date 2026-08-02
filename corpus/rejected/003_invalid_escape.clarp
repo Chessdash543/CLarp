@@ -1,0 +1,9 @@
+namespace corpus.reject.invalid_escape;
+
+use<std.io> as io;
+
+bi0 main() {
+    io::write_line("escape: \q");
+    finish to 0;
+}
+

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://c-larp.invalid/schema/diagnostics-v1.json",
+  "title": "C Larp diagnostic catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "languageVersion", "diagnostics"],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "languageVersion": {
+      "const": "0.1"
+    },
+    "diagnostics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "phase", "title"],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^[LPRTV][0-9]{4}$"
+          },
+          "phase": {
+            "enum": ["lexer", "parser", "resolution", "type", "verifier"]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}
+

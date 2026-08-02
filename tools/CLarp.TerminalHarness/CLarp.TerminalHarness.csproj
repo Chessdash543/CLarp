@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>CLarp.TerminalHarness</RootNamespace>
+    <AssemblyName>CLarp.TerminalHarness</AssemblyName>
+    <Description>Validador end-to-end do terminal C Larp via Windows ConPTY.</Description>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,10 @@
+namespace corpus.reject.return_type;
+
+fn bool is_ready() {
+    finish to 1;
+}
+
+bi0 main() {
+    finish to 0;
+}
+

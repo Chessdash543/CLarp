@@ -1,0 +1,9 @@
+namespace corpus.accept.comments;
+
+// Comentário de linha.
+bi0 main() {
+    /* Comentário
+       de bloco. */
+    finish to 0;
+}
+

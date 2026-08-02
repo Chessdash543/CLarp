@@ -1,0 +1,9 @@
+namespace corpus.reject.missing_return;
+
+fn i32 calculate() {
+    get i32 as value = 1;
+}
+
+bi0 main() {
+    finish to 0;
+}

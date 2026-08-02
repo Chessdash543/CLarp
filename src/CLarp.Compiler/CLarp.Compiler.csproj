@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>CLarp.Compiler</RootNamespace>
+    <AssemblyName>CLarp.Compiler</AssemblyName>
+    <Description>Núcleo do compilador bootstrap da linguagem C Larp.</Description>
+  </PropertyGroup>
+</Project>
+

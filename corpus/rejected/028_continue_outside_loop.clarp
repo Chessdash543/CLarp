@@ -1,0 +1,6 @@
+namespace corpus.reject.continue_outside_loop;
+
+bi0 main() {
+    continue;
+    finish to 0;
+}

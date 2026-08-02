@@ -1,0 +1,7 @@
+namespace corpus.reject.break_outside_loop;
+
+bi0 main() {
+    break;
+    finish to 0;
+}
+

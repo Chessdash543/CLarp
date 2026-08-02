@@ -1,0 +1,14 @@
+namespace corpus.reject.duplicate_function;
+
+fn i32 calculate() {
+    finish to 1;
+}
+
+fn i32 calculate() {
+    finish to 2;
+}
+
+bi0 main() {
+    finish to calculate();
+}
+

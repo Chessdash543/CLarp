@@ -1,0 +1,14 @@
+namespace corpus.accept.else_if;
+
+bi0 main() {
+    get i32 as temperature = 70;
+
+    if (temperature >= 80) {
+        finish to 1;
+    } else if (temperature >= 60) {
+        finish to 2;
+    } else {
+        finish to 3;
+    }
+}
+

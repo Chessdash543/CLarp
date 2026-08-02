@@ -1,0 +1,6 @@
+namespace corpus.reject.integer_range;
+
+bi0 main() {
+    get i32 as value = 2147483648;
+    finish to value;
+}

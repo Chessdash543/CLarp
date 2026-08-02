@@ -1,0 +1,7 @@
+namespace corpus.reject.unknown_character;
+
+bi0 main() {
+    get i32 as value = 1 $ 2;
+    finish to value;
+}
+

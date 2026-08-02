@@ -1,0 +1,16 @@
+namespace corpus.accept.continue_loop;
+
+bi0 main() {
+    get i32 as total = 0;
+
+    for (get i32 as number = 1; number <= 5; number += 1) {
+        if (number == 3) {
+            continue;
+        }
+
+        total += number;
+    }
+
+    finish to total;
+}
+

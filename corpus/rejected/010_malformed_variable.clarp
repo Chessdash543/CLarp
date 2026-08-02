@@ -1,0 +1,7 @@
+namespace corpus.reject.malformed_variable;
+
+bi0 main() {
+    get i32 value = 10;
+    finish to value;
+}
+

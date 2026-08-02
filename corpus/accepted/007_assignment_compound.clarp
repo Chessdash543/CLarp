@@ -1,0 +1,10 @@
+namespace corpus.accept.assignment_compound;
+
+bi0 main() {
+    get i32 as value = 10;
+    value += 5;
+    value *= 2;
+    value -= 13;
+    finish to value;
+}
+

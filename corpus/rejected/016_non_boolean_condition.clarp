@@ -1,0 +1,10 @@
+namespace corpus.reject.non_boolean_condition;
+
+bi0 main() {
+    if (1) {
+        finish to 1;
+    }
+
+    finish to 0;
+}
+

@@ -1,0 +1,8 @@
+namespace corpus.reject.duplicate_local;
+
+bi0 main() {
+    get i32 as value = 1;
+    get i32 as value = 2;
+    finish to value;
+}
+

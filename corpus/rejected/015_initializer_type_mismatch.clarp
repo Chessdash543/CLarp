@@ -1,0 +1,7 @@
+namespace corpus.reject.initializer_type;
+
+bi0 main() {
+    get i32 as value = true;
+    finish to value;
+}
+

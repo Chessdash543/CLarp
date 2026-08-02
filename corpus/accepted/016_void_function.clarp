@@ -1,0 +1,11 @@
+namespace corpus.accept.void_function;
+
+fn void touch() {
+    finish;
+}
+
+bi0 main() {
+    touch();
+    finish to 0;
+}
+

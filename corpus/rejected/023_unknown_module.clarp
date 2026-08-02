@@ -1,0 +1,7 @@
+namespace corpus.reject.unknown_module;
+
+use<unknown.io> as io;
+
+bi0 main() {
+    finish to 0;
+}

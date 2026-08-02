@@ -1,0 +1,61 @@
+namespace tests.linux.input;
+
+use<std.io> as io;
+
+bi0 main() {
+    get str as first = io::read_line();
+    get str as second = io::read_line();
+    io::write_line(first);
+    io::write_line(second);
+    io::write_line(first);
+
+    get str as long_line = io::read_line();
+    get str as after_long_line = io::read_line();
+    io::write_line(long_line);
+    io::write_line(after_long_line);
+
+    get i32 as maximum = io::read_i32();
+    io::write_i32(maximum);
+    io::write_line("|");
+    get i32 as minimum = io::read_i32();
+    io::write_i32(minimum);
+    io::write_line("|");
+    get i32 as explicit_plus = io::read_i32();
+    io::write_i32(explicit_plus);
+    io::write_line("|");
+    get i32 as positive_overflow = io::read_i32();
+    io::write_i32(positive_overflow);
+    io::write_line("|");
+    get i32 as negative_overflow = io::read_i32();
+    io::write_i32(negative_overflow);
+    io::write_line("|");
+    get i32 as internal_space = io::read_i32();
+    io::write_i32(internal_space);
+    io::write_line("|");
+    get i32 as sign_only = io::read_i32();
+    io::write_i32(sign_only);
+    io::write_line("|");
+    get i32 as ascii_space = io::read_i32();
+    io::write_i32(ascii_space);
+    io::write_line("|");
+
+    get bool as yes = io::read_bool();
+    io::write_bool(yes);
+    io::write_line("|");
+    get bool as no = io::read_bool();
+    io::write_bool(no);
+    io::write_line("|");
+    get bool as padded_yes = io::read_bool();
+    io::write_bool(padded_yes);
+    io::write_line("|");
+    get bool as uppercase = io::read_bool();
+    io::write_bool(uppercase);
+    io::write_line("|");
+    get bool as extra = io::read_bool();
+    io::write_bool(extra);
+    io::write_line("|");
+
+    get str as at_eof = io::read_line();
+    io::write_line(at_eof);
+    finish to 0;
+}

@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CLarp.Compiler/CLarp.Compiler.csproj" />
+    <Project Path="src/CLarp.Studio/CLarp.Studio.csproj" />
+    <Project Path="src/CLarp.Cli/CLarp.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CLarp.LinuxBackendTests/CLarp.LinuxBackendTests.csproj" />
+    <Project Path="tests/CLarp.SmokeTests/CLarp.SmokeTests.csproj" />
+    <Project Path="tests/CLarp.WindowsInputBackendTests/CLarp.WindowsInputBackendTests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/CLarp.TerminalHarness/CLarp.TerminalHarness.csproj" />
+  </Folder>
+</Solution>

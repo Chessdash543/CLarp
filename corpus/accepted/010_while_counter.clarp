@@ -1,0 +1,12 @@
+namespace corpus.accept.while_counter;
+
+bi0 main() {
+    get i32 as counter = 0;
+
+    while (counter < 5) {
+        counter += 1;
+    }
+
+    finish to counter;
+}
+

@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://c-larp.invalid/schema/corpus-manifest-v1.json",
+  "title": "C Larp corpus manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "languageVersion",
+    "minimumAccepted",
+    "minimumRejected",
+    "cases"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "languageVersion": {
+      "const": "0.1"
+    },
+    "minimumAccepted": {
+      "type": "integer",
+      "minimum": 20
+    },
+    "minimumRejected": {
+      "type": "integer",
+      "minimum": 20
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 40,
+      "items": {
+        "$ref": "#/$defs/case"
+      }
+    }
+  },
+  "$defs": {
+    "case": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "description",
+        "path",
+        "expect",
+        "phase",
+        "mode",
+        "features"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(accept|reject)-[0-9]{3}$"
+        },
+        "name": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^(accepted|rejected)/[^/]+\\.clarp$"
+        },
+        "expect": {
+          "enum": ["accept", "reject"]
+        },
+        "phase": {
+          "enum": [
+            "lexer",
+            "parser",
+            "resolution",
+            "type",
+            "verifier",
+            "runtime"
+          ]
+        },
+        "mode": {
+          "enum": ["check", "run"]
+        },
+        "features": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "expectedExit": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 255
+        },
+        "expectedStdout": {
+          "type": "string"
+        },
+        "expectedStderr": {
+          "type": "string"
+        },
+        "expectedDiagnostic": {
+          "type": "string",
+          "pattern": "^[LPRTV][0-9]{4}$"
+        },
+        "needle": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "expect": {
+                "const": "reject"
+              }
+            }
+          },
+          "then": {
+            "required": ["expectedDiagnostic", "needle"],
+            "properties": {
+              "mode": {
+                "const": "check"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "run"
+              }
+            }
+          },
+          "then": {
+            "required": ["expectedExit"]
+          }
+        }
+      ]
+    }
+  }
+}
+

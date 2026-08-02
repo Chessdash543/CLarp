@@ -1,0 +1,32 @@
+namespace CLarp.Compiler.Syntax;
+
+public enum SyntaxKind
+{
+    CompilationUnit,
+    NamespaceDeclaration,
+    QualifiedName,
+    UseDeclaration,
+    MainDeclaration,
+    FunctionDeclaration,
+    Parameter,
+    BlockStatement,
+    VariableDeclarationStatement,
+    ExpressionStatement,
+    AssignmentStatement,
+    IfStatement,
+    ElseClause,
+    WhileStatement,
+    ForStatement,
+    BreakStatement,
+    ContinueStatement,
+    FinishStatement,
+    LiteralExpression,
+    NameExpression,
+    UnaryExpression,
+    BinaryExpression,
+    ParenthesizedExpression,
+    CallExpression,
+    MemberAccessExpression,
+    AssignmentExpression,
+    ErrorExpression,
+}

@@ -1,0 +1,9 @@
+namespace corpus.accept.write_error;
+
+use<std.io> as io;
+
+bi0 main() {
+    io::write_error("Falha controlada");
+    finish to 0;
+}
+

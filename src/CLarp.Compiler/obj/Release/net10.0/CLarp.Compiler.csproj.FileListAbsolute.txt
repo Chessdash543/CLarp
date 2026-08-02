@@ -1,0 +1,11 @@
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/bin/Release/net10.0/CLarp.Compiler.deps.json
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/bin/Release/net10.0/CLarp.Compiler.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/bin/Release/net10.0/CLarp.Compiler.pdb
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/obj/Release/net10.0/CLarp.Compiler.GeneratedMSBuildEditorConfig.editorconfig
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/obj/Release/net10.0/CLarp.Compiler.AssemblyInfoInputs.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/obj/Release/net10.0/CLarp.Compiler.AssemblyInfo.cs
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/obj/Release/net10.0/CLarp.Compiler.csproj.CoreCompileInputs.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/obj/Release/net10.0/CLarp.Compiler.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/obj/Release/net10.0/refint/CLarp.Compiler.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/obj/Release/net10.0/CLarp.Compiler.pdb
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Compiler/obj/Release/net10.0/ref/CLarp.Compiler.dll

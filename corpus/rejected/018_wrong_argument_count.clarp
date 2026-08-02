@@ -1,0 +1,10 @@
+namespace corpus.reject.argument_count;
+
+fn i32 add(get i32 as first, get i32 as second) {
+    finish to first + second;
+}
+
+bi0 main() {
+    finish to add(1);
+}
+

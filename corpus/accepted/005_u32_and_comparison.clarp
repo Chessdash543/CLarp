@@ -1,0 +1,13 @@
+namespace corpus.accept.u32_comparison;
+
+bi0 main() {
+    get u32 as package_count = 42u32;
+    get bool as has_packages = package_count > 0u32;
+
+    if (has_packages) {
+        finish to 0;
+    }
+
+    finish to 1;
+}
+

@@ -1,0 +1,14 @@
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/bin/Release/net10.0/CLarp.TerminalHarness
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/bin/Release/net10.0/CLarp.TerminalHarness.deps.json
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/bin/Release/net10.0/CLarp.TerminalHarness.runtimeconfig.json
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/bin/Release/net10.0/CLarp.TerminalHarness.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/bin/Release/net10.0/CLarp.TerminalHarness.pdb
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/obj/Release/net10.0/CLarp.TerminalHarness.GeneratedMSBuildEditorConfig.editorconfig
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/obj/Release/net10.0/CLarp.TerminalHarness.AssemblyInfoInputs.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/obj/Release/net10.0/CLarp.TerminalHarness.AssemblyInfo.cs
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/obj/Release/net10.0/CLarp.TerminalHarness.csproj.CoreCompileInputs.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/obj/Release/net10.0/CLarp.TerminalHarness.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/obj/Release/net10.0/refint/CLarp.TerminalHarness.dll
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/obj/Release/net10.0/CLarp.TerminalHarness.pdb
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/obj/Release/net10.0/CLarp.TerminalHarness.genruntimeconfig.cache
+/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/tools/CLarp.TerminalHarness/obj/Release/net10.0/ref/CLarp.TerminalHarness.dll

@@ -1,0 +1,6 @@
+namespace corpus.reject.unexpected_syntax;
+
+bi0 main() {
+    else;
+    finish to 0;
+}

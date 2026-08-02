@@ -1,0 +1,5 @@
+namespace corpus.reject.missing_closing_brace;
+
+bi0 main() {
+    finish to 0;
+

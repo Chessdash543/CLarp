@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "languageVersion": "0.1",
+  "diagnostics": [
+    {
+      "code": "L0001",
+      "phase": "lexer",
+      "title": "literal de texto sem fechamento"
+    },
+    {
+      "code": "L0002",
+      "phase": "lexer",
+      "title": "comentário de bloco sem fechamento"
+    },
+    {
+      "code": "L0003",
+      "phase": "lexer",
+      "title": "sequência de escape inválida"
+    },
+    {
+      "code": "L0004",
+      "phase": "lexer",
+      "title": "dígito inválido para a base numérica"
+    },
+    {
+      "code": "L0005",
+      "phase": "lexer",
+      "title": "caractere não reconhecido"
+    },
+    {
+      "code": "P1001",
+      "phase": "parser",
+      "title": "declaração namespace ausente"
+    },
+    {
+      "code": "P1002",
+      "phase": "parser",
+      "title": "ponto e vírgula obrigatório ausente"
+    },
+    {
+      "code": "P1003",
+      "phase": "parser",
+      "title": "use fora da região de importações"
+    },
+    {
+      "code": "P1004",
+      "phase": "parser",
+      "title": "chave de fechamento ausente"
+    },
+    {
+      "code": "P1005",
+      "phase": "parser",
+      "title": "declaração de variável malformada"
+    },
+    {
+      "code": "P1006",
+      "phase": "parser",
+      "title": "atribuição usada como expressão"
+    },
+    {
+      "code": "P1099",
+      "phase": "parser",
+      "title": "sintaxe inesperada"
+    },
+    {
+      "code": "R2001",
+      "phase": "resolution",
+      "title": "declaração local duplicada"
+    },
+    {
+      "code": "R2002",
+      "phase": "resolution",
+      "title": "nome não encontrado"
+    },
+    {
+      "code": "R2003",
+      "phase": "resolution",
+      "title": "função duplicada"
+    },
+    {
+      "code": "R2004",
+      "phase": "resolution",
+      "title": "módulo ou membro desconhecido"
+    },
+    {
+      "code": "R2005",
+      "phase": "resolution",
+      "title": "ponto de entrada inválido"
+    },
+    {
+      "code": "T3001",
+      "phase": "type",
+      "title": "inicializador incompatível"
+    },
+    {
+      "code": "T3002",
+      "phase": "type",
+      "title": "condição não booleana"
+    },
+    {
+      "code": "T3003",
+      "phase": "type",
+      "title": "retorno incompatível"
+    },
+    {
+      "code": "T3004",
+      "phase": "type",
+      "title": "quantidade de argumentos incompatível"
+    },
+    {
+      "code": "T3005",
+      "phase": "type",
+      "title": "operandos incompatíveis"
+    },
+    {
+      "code": "T3006",
+      "phase": "type",
+      "title": "literal inteiro fora da faixa"
+    },
+    {
+      "code": "T3007",
+      "phase": "type",
+      "title": "void usado como tipo de valor"
+    },
+    {
+      "code": "T3008",
+      "phase": "type",
+      "title": "tipo de argumento incompatível"
+    },
+    {
+      "code": "V4001",
+      "phase": "verifier",
+      "title": "uso antes da inicialização"
+    },
+    {
+      "code": "V4002",
+      "phase": "verifier",
+      "title": "break fora de laço"
+    },
+    {
+      "code": "V4003",
+      "phase": "verifier",
+      "title": "continue fora de laço"
+    },
+    {
+      "code": "V4004",
+      "phase": "verifier",
+      "title": "retorno não garantido"
+    }
+  ]
+}

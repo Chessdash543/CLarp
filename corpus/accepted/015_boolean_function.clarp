@@ -1,0 +1,14 @@
+namespace corpus.accept.boolean_function;
+
+fn bool is_even(get i32 as value) {
+    finish to (value % 2) == 0;
+}
+
+bi0 main() {
+    if (is_even(42)) {
+        finish to 0;
+    }
+
+    finish to 1;
+}
+

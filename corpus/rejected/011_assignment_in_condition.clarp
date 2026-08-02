@@ -1,0 +1,12 @@
+namespace corpus.reject.assignment_condition;
+
+bi0 main() {
+    get i32 as value = 0;
+
+    if (value = 10) {
+        finish to 1;
+    }
+
+    finish to 0;
+}
+

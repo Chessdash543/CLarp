@@ -1,0 +1,6 @@
+namespace corpus.reject.void_local;
+
+bi0 main() {
+    get void as value;
+    finish to 0;
+}

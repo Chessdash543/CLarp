@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>CLarp.Studio</RootNamespace>
+    <AssemblyName>CLarp.Studio</AssemblyName>
+    <Description>Terminal interativo do compilador C Larp.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../CLarp.Compiler/CLarp.Compiler.csproj" />
+  </ItemGroup>
+</Project>
+

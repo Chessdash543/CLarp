@@ -1,0 +1,7 @@
+namespace corpus.accept.arithmetic_precedence;
+
+bi0 main() {
+    get i32 as result = 2 + 3 * 4;
+    finish to result;
+}
+
