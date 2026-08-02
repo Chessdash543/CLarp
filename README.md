@@ -1,68 +1,68 @@
 # C Larp
 
-C Larp é uma linguagem experimental compilada para programas de terminal e
-ferramentas de sistemas. O compilador suporta Windows x64 e Linux x86_64.
+C Larp is an experimental compiled language for terminal programs and system
+tools. The compiler supports Windows x64 and Linux x86_64.
 
-Este repositório contém o compilador bootstrap, escrito em C#/.NET, o terminal
-do compilador e os testes. Os backends próprios geram programas C Larp PE32+
-no Windows e ELF64 no Linux; os programas produzidos não usam o runtime .NET.
+This repository contains the bootstrap compiler, written in C#/.NET, the
+compiler terminal, and the tests. The native backends generate C Larp PE32+
+programs on Windows and ELF64 on Linux; the produced programs do not use the
+.NET runtime.
 
-O bootstrap executável liga os módulos próprios em uma única montagem para
-formar uma distribuição portátil e autocontida em cada sistema.
+The executable bootstrap links the native modules into a single assembly to
+form a portable, self-contained distribution on each system.
 
-## Estado
+## Status
 
-Implementação dos Blocos 1 a 8 concluída:
+Blocks 1 through 8 implementation complete:
 
-- fundação compilável, terminal inicial e comandos básicos;
-- corpus oficial com 51 programas C Larp;
-- 22 casos aceitos com resultados esperados;
-- 29 casos rejeitados cobrindo todas as fases atuais;
-- catálogo estável de diagnósticos e validador estrutural;
-- lexer real com tokens, valores, spans, linha, coluna e recuperação de erros;
-- diagnósticos léxicos `L0001` a `L0005`;
-- inspeção por `clarp emit tokens` e regressão por `clarp corpus lex`;
-- parser com AST tipada, precedência e recuperação sintática;
-- diagnósticos `P1001` a `P1006` e fallback seguro `P1099`;
-- inspeção por `clarp emit ast` e regressão por `clarp corpus parse`;
-- símbolos, escopos, tipos e inicialização definida;
-- verificação de retorno, laços, módulos e assinaturas;
-- comando real `clarp check` e regressão `clarp corpus semantic`;
-- IR tipada com funções, slots, temporários e blocos básicos;
-- lowering de condicionais, laços, curto-circuito, chamadas e retornos;
-- verificador estrutural e de tipos da IR;
-- inspeção por `clarp emit typed-ir` e regressão por `clarp corpus ir`;
-- emissor próprio de instruções AMD64 e ABI x64 do Windows;
-- escritor próprio de PE32+ com imports, unwind e relocations;
-- runtime mínimo nativo para as sete funções de `std.io`;
-- verificador estrutural PE e emissão byte a byte determinística;
-- emissor Linux x86_64 com ABI System V AMD64;
-- escritor próprio de ELF64 estático, sem `clang`, `ld`, libc ou carregador
-  dinâmico;
-- runtime Linux por syscalls, segmentos RX/R separados e pilha não executável;
-- seleção automática do backend nativo conforme o sistema hospedeiro;
-- geração por `clarp build` e regressão por `clarp corpus backend`;
-- execução integrada por `clarp run`, preservando streams e exit code;
-- timeout, limite de saída e limpeza segura de temporários;
-- terminal com todos os sete atalhos obrigatórios ativos;
-- validação ponta a ponta dos 51 casos oficiais;
-- distribuições portáteis e autocontidas para Windows x64, Linux x64 com glibc
-  e Linux x64 com musl.
+- compilable foundation, initial terminal and basic commands;
+- official corpus with 51 C Larp programs;
+- 22 accepted cases with expected results;
+- 29 rejected cases covering all current phases;
+- stable diagnostics catalog and structural validator;
+- real lexer with tokens, values, spans, line, column and error recovery;
+- lexical diagnostics `L0001` through `L0005`;
+- inspection via `clarp emit tokens` and regression via `clarp corpus lex`;
+- parser with typed AST, precedence and syntactic recovery;
+- diagnostics `P1001` through `P1006` and safe fallback `P1099`;
+- inspection via `clarp emit ast` and regression via `clarp corpus parse`;
+- symbols, scopes, types and defined initialization;
+- checking of returns, loops, modules and signatures;
+- real `clarp check` command and `clarp corpus semantic` regression;
+- typed IR with functions, slots, temporaries and basic blocks;
+- lowering of conditionals, loops, short-circuit, calls and returns;
+- structural and type checker for the IR;
+- inspection via `clarp emit typed-ir` and regression via `clarp corpus ir`;
+- own AMD64 instruction emitter and Windows x64 ABI;
+- own PE32+ writer with imports, unwind and relocations;
+- minimal native runtime for the seven `std.io` functions;
+- PE structural checker and deterministic byte-for-byte emission;
+- Linux x86_64 emitter with System V AMD64 ABI;
+- own static ELF64 writer, without `clang`, `ld`, libc or dynamic loader;
+- Linux runtime via syscalls, separate RX/R segments and non-executable stack;
+- automatic selection of the native backend according to the host system;
+- code generation via `clarp build` and regression via `clarp corpus backend`;
+- integrated execution via `clarp run`, preserving streams and exit code;
+- timeout, output limit and safe cleanup of temporaries;
+- terminal with all seven required shortcuts active;
+- end-to-end validation of the 51 official cases;
+- portable, self-contained distributions for Windows x64, Linux x64 with glibc
+  and Linux x64 with musl.
 
-Versão atual: `C Larp Compiler 0.1.0-alpha.10`. O alvo mostrado por `--version`
-é escolhido automaticamente entre `windows-x64` e `linux-x64`.
+Current version: `C Larp Compiler 0.1.0-alpha.10`. The target shown by
+`--version` is selected automatically between `windows-x64` and `linux-x64`.
 
-A Alpha 9 acrescentou um editor de código ao próprio terminal. A Alpha 10
-mantém esse editor e acrescenta entrada interativa aos programas compilados
-com `io::read_line()`, `io::read_i32()` e `io::read_bool()`. Os programas
-escritos para as versões anteriores continuam compatíveis.
+Alpha 9 added a code editor to the terminal itself. Alpha 10 keeps that editor
+and adds interactive input to compiled programs with `io::read_line()`,
+`io::read_i32()` and `io::read_bool()`. Programs written for previous versions
+remain compatible.
 
-## Usar a distribuição portátil
+## Using the portable distribution
 
-Os pacotes finais incluem o runtime necessário no próprio executável; não é
-preciso instalar .NET.
+The final packages include the required runtime inside the executable itself;
+there is no need to install .NET.
 
-No Windows 10 ou 11 x64, depois de extrair o ZIP:
+On Windows 10 or 11 x64, after extracting the ZIP:
 
 ```powershell
 .\clarp.exe --version
@@ -73,14 +73,14 @@ No Windows 10 ou 11 x64, depois de extrair o ZIP:
 .\clarp.exe run .\examples\hello.clarp
 ```
 
-Ao executar `clarp.exe` sem argumentos, use `new meu_programa.clarp` para
-começar um arquivo dentro do terminal. Consulte `docs/QUICKSTART_ALPHA_10.md`
-ou `LEIA-ME.md` dentro do pacote para o tutorial completo.
+When running `clarp.exe` without arguments, use `new meu_programa.clarp` to
+start a file inside the terminal. See `docs/QUICKSTART_ALPHA_10.md` or
+`LEIA-ME.md` inside the package for the full tutorial.
 
-No Linux x86_64, escolha o pacote `LINUX_X64` para distribuições com glibc
-(incluindo CachyOS, antiX, Arch, Debian, Ubuntu e Fedora) ou
-`LINUX_MUSL_X64` para distribuições com musl, como Alpine. Depois de extrair o
-arquivo `.tar.gz`:
+On Linux x86_64, choose the `LINUX_X64` package for distributions with glibc
+(including CachyOS, antiX, Arch, Debian, Ubuntu and Fedora) or
+`LINUX_MUSL_X64` for distributions with musl, such as Alpine. After extracting
+the `.tar.gz` archive:
 
 ```bash
 ./clarp --version
@@ -91,17 +91,17 @@ arquivo `.tar.gz`:
 ./clarp run examples/hello.clarp
 ```
 
-O pacote já registra `clarp` como executável. Se a ferramenta de extração não
-preservar a permissão, execute `chmod +x clarp`. O guia específico está em
-`docs/QUICKSTART_LINUX_X64_ALPHA_10.md`.
+The package already registers `clarp` as executable. If the extraction tool
+does not preserve the permission, run `chmod +x clarp`. The specific guide is
+in `docs/QUICKSTART_LINUX_X64_ALPHA_10.md`.
 
-O suporte Linux atual é x86_64/AMD64. ARM64 e sistemas Linux de 32 bits exigem
-backends e pacotes próprios.
+Current Linux support is x86_64/AMD64. ARM64 and 32-bit Linux systems require
+their own backends and packages.
 
-## Entrada interativa da Alpha 10
+## Alpha 10 interactive input
 
-O módulo `std.io` possui sete funções. As quatro operações de saída permanecem
-iguais, e as três novas leituras não recebem argumentos:
+The `std.io` module has seven functions. The four output operations remain the
+same, and the three new reads take no arguments:
 
 ```clarp
 get str as nome = io::read_line();
@@ -109,27 +109,27 @@ get i32 as idade = io::read_i32();
 get bool as continuar = io::read_bool();
 ```
 
-Cada chamada lê uma linha de `stdin`, com limite de 4096 bytes. `read_line`
-remove o terminador e retorna string vazia em EOF. `read_i32` aceita espaços
-externos e sinal e retorna `0` para entrada inválida ou overflow. `read_bool`
-aceita exatamente `true` ou `false` minúsculos, com espaços externos, e
-retorna `false` para qualquer entrada inválida. Veja
-`docs/INPUT_SPEC_ALPHA_10.md` e `examples/entrada.clarp`.
+Each call reads a line from `stdin`, with a 4096-byte limit. `read_line`
+removes the terminator and returns an empty string on EOF. `read_i32` accepts
+surrounding whitespace and a sign and returns `0` for invalid input or
+overflow. `read_bool` accepts exactly lowercase `true` or `false`, with
+surrounding whitespace, and returns `false` for any invalid input. See
+`docs/INPUT_SPEC_ALPHA_10.md` and `examples/entrada.clarp`.
 
-## Requisitos para desenvolver o bootstrap
+## Requirements to develop the bootstrap
 
-- Windows x64 ou Linux x86_64;
+- Windows x64 or Linux x86_64;
 - .NET SDK 10.0.300;
-- PowerShell 7/Windows PowerShell 5.1 para os scripts `.ps1`, ou Bash para o
-  script de publicação Linux.
+- PowerShell 7/Windows PowerShell 5.1 for the `.ps1` scripts, or Bash for the
+  Linux publishing script.
 
-## Compilar
+## Build
 
 ```powershell
 dotnet build CLarp.slnx -c Release
 ```
 
-## Testar
+## Test
 
 ```powershell
 dotnet run --project tests/CLarp.SmokeTests -c Release
@@ -137,15 +137,15 @@ dotnet run --project tests/CLarp.LinuxBackendTests -c Release
 dotnet run --project tests/CLarp.WindowsInputBackendTests -c Release
 ```
 
-No Windows, o fluxo interativo completo do editor pode ser exercitado em um
-pseudoterminal real depois do build:
+On Windows, the full interactive editor flow can be exercised in a real
+pseudoterminal after the build:
 
 ```powershell
 dotnet run --project tools/CLarp.TerminalHarness -c Release -- `
     src/CLarp.Cli/bin/Release/net10.0/clarp.exe --timeout 30
 ```
 
-## Executar
+## Run
 
 ```powershell
 dotnet run --project src/CLarp.Cli -- --version
@@ -165,133 +165,132 @@ dotnet run --project src/CLarp.Cli -- build examples/hello.clarp -o hello
 dotnet run --project src/CLarp.Cli -- run examples/hello.clarp
 ```
 
-Sem argumentos, o executável abre o terminal inicial do compilador.
-Sem `-o`, `build` usa `.exe` no Windows e nenhum sufixo no Linux.
+Without arguments, the executable opens the compiler's initial terminal.
+Without `-o`, `build` uses `.exe` on Windows and no suffix on Linux.
 
-## Validar o corpus
+## Validate the corpus
 
 ```powershell
 powershell.exe -ExecutionPolicy Bypass -File scripts/validate-corpus.ps1
 ```
 
-O comando confere manifesto, arquivos, codificação, caminhos, oráculos de
-execução e cobertura do catálogo de diagnósticos. Ele não interpreta nem
-compila os programas.
+The command checks the manifest, files, encoding, paths, execution oracles and
+diagnostics catalog coverage. It does not interpret or compile the programs.
 
-## Validar o lexer
+## Validate the lexer
 
 ```powershell
 powershell.exe -ExecutionPolicy Bypass -File scripts/validate-lexer.ps1
 ```
 
-Esse comando executa o lexer sobre os 51 programas e exige que os cinco casos
-léxicos inválidos produzam exatamente o código e a localização esperados.
+This command runs the lexer over the 51 programs and requires the five invalid
+lexical cases to produce exactly the expected code and location.
 
-## Validar o parser
+## Validate the parser
 
 ```powershell
 powershell.exe -ExecutionPolicy Bypass -File scripts/validate-parser.ps1
 ```
 
-O parser é executado sobre todos os casos que passam pelo lexer. As sete
-rejeições sintáticas precisam produzir código e localização exatos.
+The parser is run over all cases that pass the lexer. The seven syntactic
+rejections must produce exact code and location.
 
-## Validar a semântica
+## Validate semantics
 
 ```powershell
 powershell.exe -ExecutionPolicy Bypass -File scripts/validate-semantics.ps1
 ```
 
-Os 12 casos inválidos de lexer/parser são interrompidos antes da análise. Os
-22 programas aceitos precisam passar, e 17 precisam produzir exatamente o
-diagnóstico semântico previsto.
+The 12 invalid lexer/parser cases stop before analysis. The 22 accepted
+programs must pass, and 17 must produce exactly the expected semantic
+diagnostic.
 
-## Validar a IR tipada
+## Validate the typed IR
 
 ```powershell
 powershell.exe -ExecutionPolicy Bypass -File scripts/validate-ir.ps1
 ```
 
-Os 22 programas aceitos precisam produzir IR verificada e determinística. Os
-29 rejeitados param antes do lowering.
+The 22 accepted programs must produce verified, deterministic IR. The 29
+rejected ones stop before lowering.
 
-## Validar o backend nativo
+## Validate the native backend
 
 ```powershell
 powershell.exe -ExecutionPolicy Bypass -File scripts/validate-backend.ps1
 ```
 
-Os 22 programas aceitos precisam produzir PE32+ válido e determinístico. O
-backend é executado duas vezes sobre cada fonte e os bytes são comparados.
-No Linux, a suíte `CLarp.LinuxBackendTests` exige ELF64 AMD64 estático e
-determinístico, valida a ABI System V, as permissões dos segmentos e executa
-todo o corpus aceito em um emulador de CPU.
+The 22 accepted programs must produce valid, deterministic PE32+. The backend
+is run twice over each source and the bytes are compared. On Linux, the
+`CLarp.LinuxBackendTests` suite requires static, deterministic AMD64 ELF64,
+validates the System V ABI, segment permissions and runs the entire accepted
+corpus on a CPU emulator.
 
-Para também iniciar os programas no Windows:
+To also start the programs on Windows:
 
 ```powershell
 powershell.exe -ExecutionPolicy Bypass -File scripts/validate-native-runtime.ps1
 ```
 
-Uma política local de Integridade de Código pode bloquear executáveis sem
-assinatura. O script separa esse bloqueio externo de uma divergência real.
+A local Code Integrity policy may block unsigned executables. The script
+separates that external block from a real divergence.
 
-## Validar o fluxo ponta a ponta
+## Validate the end-to-end flow
 
 ```powershell
 powershell.exe -ExecutionPolicy Bypass -File scripts/validate-end-to-end.ps1
 ```
 
-Esse script usa o comando público `run` nos 51 programas, compara exatamente
-stdout, stderr e exit code, confirma as rejeições e procura temporários
-vazados. Ele também executa uma fonte em caminho com espaços e símbolos e
-confirma que um `.exe` persistente vizinho permanece intacto.
+This script uses the public `run` command on the 51 programs, compares exactly
+stdout, stderr and exit code, confirms the rejections and looks for leaked
+temporaries. It also runs a source on a path with spaces and symbols and
+confirms that a neighboring persistent `.exe` remains intact.
 
-## Terminal interativo
+## Interactive terminal
 
-Sem argumentos, `clarp` abre o terminal com dois modos:
+Without arguments, `clarp` opens the terminal with two modes:
 
-- **modo de comandos**, usado para escolher ações e arquivos;
-- **modo de edição**, usado para escrever o código C Larp no próprio terminal.
+- **command mode**, used to choose actions and files;
+- **edit mode**, used to write C Larp code inside the terminal itself.
 
-Os comandos do editor são:
+The editor commands are:
 
-| Comando | Ação |
+| Command | Action |
 |---|---|
-| `new [arquivo.clarp]` | inicia um buffer com modelo básico e entra no editor |
-| `open [arquivo.clarp]` | abre um arquivo existente e entra no editor |
-| `edit` | volta ao editor com o buffer atual |
-| `save [novo.clarp]` | salva em UTF-8 ou escolhe um novo caminho |
-| `close` | fecha o buffer atual, com proteção se houver alterações |
-| `larpfetch [tema]` | mostra logo/especificações e troca as cores da sessão |
+| `new [arquivo.clarp]` | starts a buffer with a basic template and enters the editor |
+| `open [arquivo.clarp]` | opens an existing file and enters the editor |
+| `edit` | returns to the editor with the current buffer |
+| `save [novo.clarp]` | saves in UTF-8 or chooses a new path |
+| `close` | closes the current buffer, with protection if there are changes |
+| `larpfetch [tema]` | shows logo/specs and changes the session colors |
 
-Os comandos já existentes continuam disponíveis: `check`, `build`, `run`,
-`status`, `clear`, `help` e `quit`.
+The existing commands remain available: `check`, `build`, `run`, `status`,
+`clear`, `help` and `quit`.
 
-| Tecla | Ação | Modo |
+| Key | Action | Mode |
 |---|---|---|
-| `Ctrl+N` | novo arquivo | comandos |
-| `Ctrl+O` | abrir arquivo | comandos |
-| `Ctrl+E` | entrar ou voltar ao editor | comandos |
-| `Ctrl+S` | salvar | ambos |
-| `F6` | verificar diretamente o conteúdo atual do buffer | ambos |
-| `F7` | salvar e compilar | ambos |
-| `F5` | salvar, compilar e executar | ambos |
-| `F8` ou `Esc` | voltar aos comandos sem perder o buffer | editor |
-| `F1` | ajuda | ambos |
-| `Ctrl+L` | limpar ou redesenhar a tela | comandos |
-| `Ctrl+Q` | sair com proteção de alterações | ambos |
+| `Ctrl+N` | new file | commands |
+| `Ctrl+O` | open file | commands |
+| `Ctrl+E` | enter or return to the editor | commands |
+| `Ctrl+S` | save | both |
+| `F6` | check the current buffer contents directly | both |
+| `F7` | save and compile | both |
+| `F5` | save, compile and run | both |
+| `F8` or `Esc` | return to commands without losing the buffer | editor |
+| `F1` | help | both |
+| `Ctrl+L` | clear or redraw the screen | commands |
+| `Ctrl+Q` | quit with change protection | both |
 
-O editor mantém um único buffer e mostra linhas, cursor, arquivo atual e estado
-de alteração. Operações que substituem ou fecham um buffer alterado não o
-descartam silenciosamente. Se o arquivo mudar fora do compilador, o editor
-recusa a sobrescrita; `save outro.clarp` preserva o buffer em um novo caminho.
+The editor keeps a single buffer and shows lines, cursor, current file and
+change state. Operations that replace or close a changed buffer do not discard
+it silently. If the file changes outside the compiler, the editor refuses to
+overwrite; `save outro.clarp` preserves the buffer at a new path.
 
-### Larpfetch e temas
+### Larpfetch and themes
 
-`larpfetch` mostra uma logo hexagonal em caracteres e informações reais da
-versão, linguagem, alvo nativo, sistema, arquitetura, CPU lógica, runtime,
-biblioteca disponível, terminal, documento e tema atual.
+`larpfetch` shows a hexagonal logo in characters and real information about
+version, language, native target, system, architecture, logical CPU, runtime,
+available library, terminal, document and current theme.
 
 ```text
 larpfetch
@@ -299,36 +298,36 @@ larpfetch temas
 larpfetch roxo
 ```
 
-Temas disponíveis: `padrao`, `roxo`, `azul`, `verde`, `ambar`, `vermelho` e
-`mono`. A alteração vale para a sessão atual do C Larp e não modifica o
-fundo nem a configuração global do terminal.
+Themes available: `padrao`, `roxo`, `azul`, `verde`, `ambar`, `vermelho` and
+`mono`. The change applies to the current C Larp session and does not modify
+the terminal background or global configuration.
 
-A Alpha 10 ainda não possui depurador, autocomplete, múltiplas abas ou realce
-semântico de sintaxe.
+Alpha 10 does not yet have a debugger, autocomplete, multiple tabs or semantic
+syntax highlighting.
 
-## Publicação
+## Publishing
 
-Os scripts da Alpha 10 publicam e empacotam a edição Windows sem substituir
-artefatos da Alpha 9:
+The Alpha 10 scripts publish and package the Windows edition without replacing
+Alpha 9 artifacts:
 
 ```powershell
 powershell.exe -ExecutionPolicy Bypass -File scripts/publish-alpha-10.ps1
 powershell.exe -ExecutionPolicy Bypass -File scripts/package-alpha-10.ps1
 ```
 
-O publish gera um único `clarp.exe` autocontido; o pacote reúne o executável,
-seis exemplos, o corpus e a documentação. Os scripts
-`publish-alpha-9.ps1`, `package-alpha-9.ps1`,
-`audit-package-alpha-9.ps1` e `release-alpha-9.ps1` permanecem no
-repositório para reproduzir e auditar a edição anterior.
+The publish generates a single self-contained `clarp.exe`; the package brings
+together the executable, six examples, the corpus and the documentation. The
+scripts `publish-alpha-9.ps1`, `package-alpha-9.ps1`,
+`audit-package-alpha-9.ps1` and `release-alpha-9.ps1` remain in the repository
+to reproduce and audit the previous edition.
 
-Os scripts do Bloco 8 continuam no repositório como registro histórico, mas a
-reprodução exata da Alpha 8 depende da árvore-fonte original; os artefatos
-Alpha 8 já auditados permanecem preservados em `outputs`.
+The Block 8 scripts remain in the repository as historical record, but exact
+reproduction of Alpha 8 depends on the original source tree; the already
+audited Alpha 8 artifacts remain preserved in `outputs`.
 
-Para Linux, `scripts/publish-alpha-10-linux-x64.ps1` e
-`scripts/package-alpha-10-linux-x64.ps1` geram os pacotes glibc ou musl a
-partir de qualquer máquina com o SDK .NET:
+For Linux, `scripts/publish-alpha-10-linux-x64.ps1` and
+`scripts/package-alpha-10-linux-x64.ps1` generate the glibc or musl packages
+from any machine with the .NET SDK:
 
 ```powershell
 powershell.exe -ExecutionPolicy Bypass `
@@ -337,27 +336,27 @@ powershell.exe -ExecutionPolicy Bypass `
     -File scripts/package-alpha-10-linux-x64.ps1
 ```
 
-Os executáveis C Larp gerados no Linux são ELF64 estáticos por syscalls e não
-dependem da libc da distribuição.
+C Larp executables generated on Linux are static ELF64 via syscalls and do not
+depend on the distribution's libc.
 
-## Arquitetura
+## Architecture
 
 ```text
-arquivo .clarp
+.clarp file
     -> lexer
     -> parser / AST
-    -> resolução e tipos
-    -> IR tipada
-    -> seleção do alvo hospedeiro
-       -> backend Windows x64 / ABI Microsoft -> executável PE/COFF
-       -> backend Linux x86_64 / ABI System V -> executável ELF64 estático
+    -> resolution and types
+    -> typed IR
+    -> host target selection
+       -> Windows x64 backend / Microsoft ABI -> PE/COFF executable
+       -> Linux x86_64 backend / System V ABI -> static ELF64 executable
 ```
 
-Os contratos aprovados estão em `docs/SCOPE_V0.1.md`. As especificações ficam
-em `docs/LEXICAL_SPEC_V0.1.md`, `docs/SYNTAX_SPEC_V0.1.md` e
-`docs/SEMANTIC_SPEC_V0.1.md`. O contrato da IR está em
-`docs/TYPED_IR_SPEC_V0.1.md` e o backend em
-`docs/NATIVE_BACKEND_SPEC_V0.1.md`. O runner e o terminal estão em
-`docs/EXECUTION_SPEC_V0.1.md`; o contrato detalhado da entrada está em
-`docs/INPUT_SPEC_ALPHA_10.md`. O formato do corpus está em `corpus/README.md`,
-os erros em `docs/DIAGNOSTICS_V0.1.md` e o progresso em `docs/STATUS.md`.
+The approved contracts are in `docs/SCOPE_V0.1.md`. The specifications are in
+`docs/LEXICAL_SPEC_V0.1.md`, `docs/SYNTAX_SPEC_V0.1.md` and
+`docs/SEMANTIC_SPEC_V0.1.md`. The IR contract is in
+`docs/TYPED_IR_SPEC_V0.1.md` and the backend in
+`docs/NATIVE_BACKEND_SPEC_V0.1.md`. The runner and the terminal are in
+`docs/EXECUTION_SPEC_V0.1.md`; the detailed input contract is in
+`docs/INPUT_SPEC_ALPHA_10.md`. The corpus format is in `corpus/README.md`, the
+errors in `docs/DIAGNOSTICS_V0.1.md` and the progress in `docs/STATUS.md`.
