@@ -1,0 +1,2 @@
+/home/ryanv/Documentos/GitHub/CLarp/artifacts/publish-linux/clarp.pdb
+/home/ryanv/Documentos/GitHub/CLarp/artifacts/publish-linux/clarp

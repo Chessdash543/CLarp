@@ -8,16 +8,13 @@ public static class StudioLarpFetch
 {
     private static readonly string[] Logo =
     [
-        "        /################\\",
-        "      /####################\\",
-        "     /#####   C LARP   ######\\",
-        "    |#####    ______     #####|",
-        "    |#####   / ____|     #####|",
-        "    |#####  | |          #####|",
-        "    |#####  | |___       #####|",
-        "     \\#####  \\____|    #####/ ",
-        "      \\####################/  ",
-        "        \\################/    ",
+    	" #####                              ",
+		"#     # #        ##   #####  #####  ",
+		"#       #       #  #  #    # #    # ",
+		"#       #      #    # #    # #    # ",
+		"#       #      ###### #####  #####  ",
+		"#     # #      #    # #   #  #      ",
+		" #####  ###### #    # #    # #      "
     ];
 
     private const int LogoColumnWidth = 35;
@@ -74,23 +71,22 @@ public static class StudioLarpFetch
         [
             ProductInfo.ProductName,
             new string('-', ProductInfo.ProductName.Length),
-            $"Versao:      {ProductInfo.Version}",
-            $"Linguagem:   Alpha {ProductInfo.LanguageVersion}",
-            "Editor:      terminal integrado",
-            $"Alvo:        {NativeHostSupport.TargetMoniker}",
-            $"Saida:       {NativeHostSupport.ArtifactDescription} nativo",
-            $"Host:        {SingleLine(RuntimeInformation.OSDescription)}",
-            $"Arquitetura: {ArchitectureName(
+            $"Version:      {ProductInfo.Version}",
+            $"Language:     Alpha {ProductInfo.LanguageVersion}",
+            $"Target:       {NativeHostSupport.TargetMoniker}",
+            $"Output:       {NativeHostSupport.ArtifactDescription} nativo",
+            $"Host:         {SingleLine(RuntimeInformation.OSDescription)}",
+            $" type:         {ArchitectureName(
                 RuntimeInformation.ProcessArchitecture)}"
                 + $" / SO {ArchitectureName(
                     RuntimeInformation.OSArchitecture)}",
-            $"CPU logicas: {Environment.ProcessorCount}",
-            $"Runtime:     {SingleLine(
-                RuntimeInformation.FrameworkDescription)}",
-            "Biblioteca:  std.io (7 funcoes)",
-            $"Terminal:    {terminalSize}",
-            $"Documento:   {documentStatus}",
-            $"Tema:        {TerminalTheme.CurrentName}",
+            $" CPU logics:   {Environment.ProcessorCount}",
+            $" Runtime:      {SingleLine(
+                RuntimeInforation.FrameworkDescription)}",
+            " library:        std.io (7 functions)",
+            $" Terminal:     {terminalSize}",
+            $" Document:     {documentStatus}",
+            $" Theme:        {TerminalTheme.CurrentName}",
         ];
     }
 

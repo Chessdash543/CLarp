@@ -1,11 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "FZiXFiLWnwo=",
+  "dgSpecHash": "VfBkYOz0avg=",
   "success": true,
-  "projectFilePath": "/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/src/CLarp.Cli/CLarp.Cli.csproj",
+  "projectFilePath": "/home/ryanv/Documentos/GitHub/CLarp/src/CLarp.Cli/CLarp.Cli.csproj",
   "expectedPackageFiles": [
-    "/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/.packages/microsoft.netcore.app.runtime.linux-x64/10.0.8/microsoft.netcore.app.runtime.linux-x64.10.0.8.nupkg.sha512",
-    "/home/ryanv/Downloads/C_LARP_COMPILADOR_0.1.0-alpha.10_CODIGO_FONTE_WINDOWS_LINUX/.packages/microsoft.aspnetcore.app.runtime.linux-x64/10.0.8/microsoft.aspnetcore.app.runtime.linux-x64.10.0.8.nupkg.sha512"
+    "/home/ryanv/Documentos/GitHub/CLarp/.packages/microsoft.net.illink.tasks/10.0.10/microsoft.net.illink.tasks.10.0.10.nupkg.sha512",
+    "/home/ryanv/Documentos/GitHub/CLarp/.packages/microsoft.netcore.app.runtime.linux-x64/10.0.10/microsoft.netcore.app.runtime.linux-x64.10.0.10.nupkg.sha512",
+    "/home/ryanv/Documentos/GitHub/CLarp/.packages/microsoft.aspnetcore.app.ref/10.0.10/microsoft.aspnetcore.app.ref.10.0.10.nupkg.sha512",
+    "/home/ryanv/Documentos/GitHub/CLarp/.packages/microsoft.aspnetcore.app.runtime.linux-x64/10.0.10/microsoft.aspnetcore.app.runtime.linux-x64.10.0.10.nupkg.sha512",
+    "/home/ryanv/Documentos/GitHub/CLarp/.packages/microsoft.netcore.app.host.linux-x64/10.0.10/microsoft.netcore.app.host.linux-x64.10.0.10.nupkg.sha512"
   ],
   "logs": []
 }
